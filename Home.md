@@ -1,7 +1,7 @@
 
 1- [Hydra Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core)
 
-2- [Hydra WebApi Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core-WebApi)
+2- [Hydra WebApi Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
 
 3- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
 
