@@ -8,11 +8,11 @@ It contains the IAggregateRoot, empty interface responsible only to mark that yo
 
 ### How to use an Aggregate Root:
 For example in your domain entity you can define:
-``   public class ExampleData : Entity, IAggregateRoot 
+` public class ExampleData : Entity, IAggregateRoot 
     {
         public int Id { get; set; }
         public string Name { get; set; }
-    }
+    }`  
 
 ## - Validations
 It has an interface used to implement ValidationResult. For this one you can implement using for example FluentValidation or any other library of your choice.
