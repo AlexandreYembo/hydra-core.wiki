@@ -1,0 +1,1 @@
+This library has an abstract implementation of DbContext where extends the behavior by implementing the Mediator Handler after Save a data in database.
