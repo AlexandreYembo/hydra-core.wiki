@@ -1,6 +1,8 @@
 1- [Hydra Core Abstractions](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Abstractions)
+
 2- [Hydra Core Specification](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Specification)
-3- 
+
+3- [Hydra Core Domain](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Domain)
 
 2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api) - TODO
 
