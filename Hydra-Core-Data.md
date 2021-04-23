@@ -4,7 +4,7 @@ This library has an abstract implementation of DbContext where extends the behav
 You can create a new Context and implement ```HydraDbContext```, in the follow example:
 ```c#
   public class ExampleContext: HydraDbContext
-    {
+  {
         //It is a kind of factory that will be configure the context on Startup.cs
         public ExampleContext(DbContextOptions<ExampleContext> options) : base(options, null){ }
 
@@ -18,4 +18,5 @@ You can create a new Context and implement ```HydraDbContext```, in the follow e
             
             base.OnModelCreating(modelBuilder);
         }
+   }
 ```
