@@ -3,7 +3,7 @@ This project contains a folder called Specification, that is a easy way to imple
 
 Example of the usage: Class for validation, for each item you will need to create a new specification.
 ```c#
- public class VoucherActiveSpecification : Specification<Voucher>
+public class VoucherActiveSpecification : Specification<Voucher>
 {
         public override Expression<Func<Voucher, bool>> ToExpression() => voucher => voucher.Active == true;
 }
