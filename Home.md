@@ -4,6 +4,8 @@
 
 3- [Hydra Core Domain](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Domain)
 
+4- [Hydra Core Data](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Data)
+
 2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
 
 3- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
