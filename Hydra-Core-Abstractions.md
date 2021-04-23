@@ -9,7 +9,7 @@ It contains the IAggregateRoot, empty interface responsible only to mark that yo
 ### How to use an Aggregate Root:
 For example in your domain entity you can define:
 ```c# 
-    public class ExampleData : Entity, IAggregateRoot 
+    public class MyDomainEntity: Entity, IAggregateRoot 
     {
         public int Id { get; set; }
         public string Name { get; set; }
