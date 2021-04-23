@@ -4,9 +4,9 @@
 
 3- [Hydra Core Domain](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Domain)
 
-2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api) - TODO
+2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
 
-3- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus) - TODO
+3- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
 
-4- [Hydra gPRC Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core-grpc) - TODO
+4- [Hydra gPRC Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core-grpc)
 
