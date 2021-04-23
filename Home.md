@@ -1,4 +1,4 @@
-1- [Hydra Core Abstractions](https://github.com/AlexandreYembo/hydra-core/wiki/1--Hydra.Core.Abstractions) - TODO
+1- [Hydra Core Abstractions](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Abstractions) - TODO
 
 1- [Hydra Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core) - Move implementation to other projects
 
