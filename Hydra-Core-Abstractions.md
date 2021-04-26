@@ -33,7 +33,7 @@ To inheritance of `Entity` you must need to create a reference in your project w
 ##### Important: IAggregateRoot also is declared in `IRepository` interface. Again, it means that all domain entity that has this interface is an aggregate root. At the end, you want to provide your entity to save in the repository, you must need to add ```IAggregateRoot``` to mark the entity. If you entity is not aggregate root, you should consider it as child of an aggregate root, so for that you should assign this interface.
 
 ## - Queries
-Queries have model that you can apply for Query repositories.
+Queries have models that you can apply for Query repositories.
 
 ## - Validations
 It has an interface used to implement ValidationResult. For this one you can implement using for example FluentValidation or any other library of your choice.
