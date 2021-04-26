@@ -28,6 +28,8 @@ For example in your domain entity you can define:
         public string Name { get; set; }
     }
 ```
+## - Queries
+Queries have model that you can apply for Query repositories.
 
 To inheritance of `Entity` you must need to create a reference in your project with the library: [Hydra.Core.Domain](https://github.com/AlexandreYembo/hydra-core/tree/master/dotnet3.1/Framework/Hydra.Core.Domain)
 
