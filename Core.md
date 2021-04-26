@@ -19,8 +19,3 @@ In the startup file, before call the method to register the depedency injection,
 ```c#
 services.AddMediatR(typeof(Startup));
 ```
-
-##### Configuring Dependency injection in your application.
-```c# 
-services.AddScoped<INotificationHandler<DomainNotification>, DomainNotificationHandler>();
-```
