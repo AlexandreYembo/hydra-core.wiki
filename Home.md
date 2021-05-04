@@ -6,7 +6,7 @@
 
 4- [Hydra Core Data](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Data)
 
-4- [Hydra Core Data Query](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Data-Query)
+5- [Hydra Core Data Query](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Data-Query)
 
 2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
 
