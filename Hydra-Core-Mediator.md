@@ -1,0 +1,1 @@
+This library has the responsibility to implement commands and events used to communicate services via Message bus or internal via Mediator Handler
