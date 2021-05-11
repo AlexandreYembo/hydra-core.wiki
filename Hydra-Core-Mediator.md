@@ -18,7 +18,7 @@ Then once you have it declared you can create your command Handler by declaring 
 ```
 Where Command provide an income parameter and the result itself expects a ```CommandResult``` with your object that you want to provide any more details.
 
-### Registering the dependency injection for Command Handler:
+#### Registering the dependency injection for Command Handler:
 ```c#
 services.AddScoped<IRequestHandler<YourCommand, CommandResult<YourResultCommand>>, YourCommandHandler>()
 ```
@@ -29,3 +29,12 @@ services.AddScoped<IRequestHandler<TestCommand, CommandResult<TestCommandResult>
             
 services.AddMediatR(typeof(Startup));
 ```
+
+### Integration
+Integration are events used to communicate between 2 or more services that are listening it in the Message Queue.
+To create an integration event you must need to have the follow structure in your commandHandler:
+```c#
+  public class UserSaveIntegrationEvent : IntegrationEvent
+```
+
+You can see the structure here: [UserSaveIntegrationEvent](https://github.com/AlexandreYembo/hydra-ecommerce-integrations/blob/main/Hydra.User.Integration/Messages/UserSaveIntegrationEvent.cs)
