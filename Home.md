@@ -10,7 +10,7 @@
 
 6- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
 
-7- [Hydra Core Mediator](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Mediator)
+7- [Hydra Core Mediator](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Mediator)
 
 
 2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
