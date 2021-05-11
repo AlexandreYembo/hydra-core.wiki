@@ -16,7 +16,7 @@ Then once you have it declared you can create your command Handler by declaring 
         }
     }
 ```
-Where Command provide an income parameter and the result itself expects a CommandResult with your object that you want to provide any more details.
+Where Command provide an income parameter and the result itself expects a ```CommandResult``` with your object that you want to provide any more details.
 
 ### Registering the dependency injection:
 ```c#
