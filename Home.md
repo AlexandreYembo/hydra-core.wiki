@@ -8,10 +8,14 @@
 
 5- [Hydra Core Data Query](https://github.com/AlexandreYembo/hydra-core/wiki/Hydra-Core-Data-Query)
 
+6- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
+
+7- [Hydra Core Mediator](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Mediator)
+
 
 2- [Hydra Core API](https://github.com/AlexandreYembo/hydra-core/wiki/Core-Api)
 
-3- [Hydra Core MessageBus](https://github.com/AlexandreYembo/hydra-core/wiki/Core-MessageBus)
+
 
 4- [Hydra gPRC Core](https://github.com/AlexandreYembo/hydra-core/wiki/Core-grpc)
 
