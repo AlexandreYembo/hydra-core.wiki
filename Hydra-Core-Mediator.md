@@ -8,8 +8,8 @@ You command must declare a command type to be recognized as a command in the Com
 Then once you have it declared you can create your command Handler by declaring the ```TestCommand ```, You can see the example of the CommandHandler implentation here: [TestCommandHandler](https://github.com/AlexandreYembo/hydra-core/blob/master/dotnet3.1/Examples/Hydra.Core.Example.Domain/Commands/TestCommandHandler.cs)
 ```c#
  public class TestCommandHandler : CommandHandler,
-                                        IRequestHandler<TestCommand, CommandResult<TestCommandResult>>
-    {
+                                  IRequestHandler<TestCommand, CommandResult<TestCommandResult>>
+ {
         public Task<CommandResult<TestCommandResult>> Handle(TestCommand request, CancellationToken cancellationToken)
         {
          
